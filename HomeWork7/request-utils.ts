@@ -1,10 +1,10 @@
 // 1. Format ID
-function formatId(id: number): string {
+export function formatId(id: number): string {
   return "ID-" + id;
 }
 
 // 2. Calculate SLA date
-function calculateSla(createdDate: Date, hours: number): Date {
+export function calculateSla(createdDate: Date, hours: number): Date {
   const result = new Date(createdDate);
 
   result.setHours(result.getHours() + hours);
@@ -13,14 +13,14 @@ function calculateSla(createdDate: Date, hours: number): Date {
 }
 
 // 3. Check if task is overdue
-function isOverdue(dueDate: Date): boolean {
+export function isOverdue(dueDate: Date): boolean {
   const today = new Date();
 
   return today > dueDate;
 }
 
 // 4. Validate title (5-100 characters)
-function validateTitle(title: string): boolean {
+export function validateTitle(title: string): boolean {
   const length = title.trim().length;
 
   if (length >= 5 && length <= 100) {
@@ -31,7 +31,7 @@ function validateTitle(title: string): boolean {
 }
 
 // 5. Check category
-function checkCategory(category: string): boolean {
+export function checkCategory(category: string): boolean {
   const allowedCategories: string[] = [
     "Bug",
     "Feature",
@@ -43,7 +43,7 @@ function checkCategory(category: string): boolean {
 }
 
 // 6. Create summary text
-function createSummary(
+export function createSummary(
   title: string,
   category: string
 ): string {

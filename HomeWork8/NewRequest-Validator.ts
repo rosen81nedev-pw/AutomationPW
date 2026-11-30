@@ -5,7 +5,7 @@ type ContactDetails = {
   phoneNumber: string;
 };
 
-type Location1 = {
+type Location = {
   country: string;
   city: string;
   address: string;
@@ -26,7 +26,7 @@ type Attachment = {
 
 type NewRequest = {
   contactDetails: ContactDetails;
-  location: Location1;
+  location: Location;
   requestDetails: RequestDetails;
   attachments: Attachment[];
 };
