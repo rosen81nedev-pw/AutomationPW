@@ -1,0 +1,10 @@
+{ "id": 1, "userId": 101, "method": "GET", "endpoint": "/users" },
+{ "id": 2, "userId": 102, "method": "POST", "endpoint": "/orders" },
+{ "id": 3, "userId": 103, "method": "DELETE", "endpoint": "/products/5" },
+{ "id": "4", "userId": 104, "method": "GET", "endpoint": "/items" },
+{ "id": 5, "userId": 105, "method": "PUT", "endpoint": "/users/5" },
+{ "id": 6, "userId": 106, "method": "GET", "endpoint": "/reports" },
+{ "id": 7, "userId": "107", "method": "POST", "endpoint": "/login" },
+{ "id": 8, "userId": 108, "method": "GET", "endpoint": "/settings" },
+{ "id": 9, "userId": 109, "method": "PATCH", "endpoint": "/profile" },
+{ "id": 10, "userId": 110, "method": "GET" }
