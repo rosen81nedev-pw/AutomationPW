@@ -1,4 +1,3 @@
-[
 { "id": 1, "userId": 101, "method": "GET", "endpoint": "/users" },
 { "id": 2, "userId": 102, "method": "POST", "endpoint": "/orders" },
 { "id": 3, "userId": 103, "method": "DELETE", "endpoint": "/products/5" },
@@ -9,4 +8,3 @@
 { "id": 8, "userId": 108, "method": "GET", "endpoint": "/settings" },
 { "id": 9, "userId": 109, "method": "PATCH", "endpoint": "/profile" },
 { "id": 10, "userId": 110, "method": "GET" }
-]
