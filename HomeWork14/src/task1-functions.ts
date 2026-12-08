@@ -10,7 +10,7 @@
  * Hint: String(id).padStart(4, '0')
  */
 export function formatRequestId(id: number): string {
-  throw new Error('TODO: implement formatRequestId');
+  return `REQ-${String(id).padStart(4, '0')}`;
 }
 
 /**
@@ -25,5 +25,13 @@ export function formatRequestId(id: number): string {
  *   if (priority < 1 || priority > 5) { throw new Error('Priority must be 1-5'); }
  */
 export function slaHours(priority: number): number {
-  throw new Error('TODO: implement slaHours');
+  if (priority < 1 || priority > 5) { 
+    throw new Error('Priority must be 1-5');
+   } else if(priority === 1){
+          return 4;     
+    } else if(priority <= 3){
+        return 24;
+      } else{
+        return 72;
+      }
 }

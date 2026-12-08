@@ -25,9 +25,34 @@ describe('isValidTitle', () => {
     expect(result).toBe(true);
   });
 
-  test.todo('returns false for a title with 4 characters');
-  test.todo('returns true for a title with 5 characters');
-  test.todo('returns true for a title with 100 characters');
-  test.todo('returns false for a title with 101 characters');
-  test.todo('ignores spaces around the title');
+  test('returns false for a title with 3 characters', () => {
+      const title = 'one';
+      const result = isValidTitle(title);
+      expect(result).toBe(false);
+  });
+  test('returns false for a title with 4 characters', () => {
+      const title = 'None';
+      const result = isValidTitle(title);
+      expect(result).toBe(false);
+  });
+  test('returns true for a title with 5 characters', () => {
+    const title = 'Title';
+    const result = isValidTitle(title);
+    expect(result).toBe(true);
+  });
+  test('returns true for a title with 100 characters', () => {
+    const title = 'Title isOK'.repeat(10);
+    const result = isValidTitle(title);
+    expect(result).toBe(true);
+  });
+  test('returns false for a title with 101 characters', () => {
+    const title = 'Title isOK'.repeat(10) + '1';
+    const result = isValidTitle(title);
+    expect(result).toBe(false);
+  });
+  test('ignores spaces around the title', () => {
+    const title = '    Is title OK?    '.trim();
+    const result = isValidTitle(title);
+    expect(result).toBe(true);
+  });
 });
