@@ -1,0 +1,14 @@
+{
+  "admin": {
+    "username": "admin@example.com",
+    "password": "admin123"
+  },
+  "citizen": {
+    "username": "citizen@example.com",
+    "password": "citizen123"
+  },
+  "employee": {
+    "username": "employee@example.com",
+    "password": "employee123"
+  }
+}
